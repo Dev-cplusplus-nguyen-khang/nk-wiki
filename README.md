@@ -43,8 +43,8 @@
 
 * **Phát triển và duy trì:** Hà Thúc Nguyên Khang
 * **Địa điểm:** Ngũ Hành Sơn, Đà Nẵng, Việt Nam
-* **GitHub:** https://github.com
-* **Zalo:** https://zalo.me
+* **GitHub:** https://github.com/Dev-cplusplus-nguyen-khang
+* **Zalo:** (+84) 905072081
 * **Email:** nguyenkhang2909.vn@gmail.com
-* **TikTok:** https://tiktok.com
-* **Facebook:** https://facebook.com
+* **TikTok:** [https://tiktok.com](https://www.tiktok.com/@h.t.ng.k9?lang=vi-VN)
+* **Facebook:** [https://facebook.com](https://www.facebook.com/khang.david.53061/)
