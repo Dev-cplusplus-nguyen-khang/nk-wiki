@@ -33,7 +33,8 @@
 
 ## Hướng dẫn tham gia & sử dụng
 
-1. Truy cập địa chỉ chính thức của **NK Wiki**: [nk-wiki.nguyenkhang2909-vn.workers.dev](https://workers.dev)
+1. Truy cập địa chỉ chính thức của **NK Wiki**: [nk-wiki.nguyenkhang2909-vn.workers.dev]([https://nk-wiki.nguyenkhang2909-vn.workers.dev/](https://nk-wiki.nguyenkhang2909-vn.workers.dev/)
+)
 2. Chọn mục **Đăng ký** để tạo tài khoản thành viên mới.
 3. Chờ Admin xét duyệt kích hoạt tài khoản để mở khóa toàn bộ tính năng tải xuống và đóng góp tài liệu hoặc mã nguồn.
 
