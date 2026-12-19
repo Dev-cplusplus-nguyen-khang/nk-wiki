@@ -1,6 +1,6 @@
 # NK Wiki — Thư Viện Tài Liệu, Mã Nguồn & Phần Mềm Cá Nhân
 
-**Truy cập trực tiếp hệ thống:** [https://workers.dev](https://workers.dev)
+**Truy cập trực tiếp hệ thống:** https://nk-wiki.nguyenkhang2909-vn.workers.dev/
 
 **NK Wiki** là hệ thống lưu trữ đám mây (Cloud) cá nhân, nơi tổng hợp tài liệu học tập, thư viện mã nguồn lập trình và là cổng phát hành chính thức các phần mềm, công cụ mã nguồn mở (Open-source) được đồng bộ trực tiếp theo thời gian thực.
 
@@ -33,8 +33,7 @@
 
 ## Hướng dẫn tham gia & sử dụng
 
-1. Truy cập địa chỉ chính thức của **NK Wiki**: [nk-wiki.nguyenkhang2909-vn.workers.dev]([https://nk-wiki.nguyenkhang2909-vn.workers.dev/](https://nk-wiki.nguyenkhang2909-vn.workers.dev/)
-)
+1. Truy cập địa chỉ chính thức của **NK Wiki**: https://nk-wiki.nguyenkhang2909-vn.workers.dev/
 2. Chọn mục **Đăng ký** để tạo tài khoản thành viên mới.
 3. Chờ Admin xét duyệt kích hoạt tài khoản để mở khóa toàn bộ tính năng tải xuống và đóng góp tài liệu hoặc mã nguồn.
 
@@ -44,8 +43,8 @@
 
 * **Phát triển và duy trì:** Hà Thúc Nguyên Khang
 * **Địa điểm:** Ngũ Hành Sơn, Đà Nẵng, Việt Nam
-* **GitHub:** [Dev-cplusplus-nguyen-khang](https://github.com)
-* **Zalo:** [0905072081](https://zalo.me)
+* **GitHub:** https://github.com
+* **Zalo:** https://zalo.me
 * **Email:** nguyenkhang2909.vn@gmail.com
-* **TikTok:** [@h.t.ng.k9](https://tiktok.com)
-* **Facebook:** [Khang David](https://facebook.com)
+* **TikTok:** https://tiktok.com
+* **Facebook:** https://facebook.com
